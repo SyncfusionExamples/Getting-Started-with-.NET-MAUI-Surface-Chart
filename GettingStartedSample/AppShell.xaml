@@ -1,0 +1,10 @@
+<Shell
+    x:Class="GettingStartedSample.AppShell"
+    xmlns:local="clr-namespace:GettingStartedSample"
+    Title="GettingStartedSample">
+
+    <ShellContent
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>

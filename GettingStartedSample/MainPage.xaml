@@ -1,0 +1,44 @@
+﻿<ContentPage x:Class="GettingStartedSample.MainPage"
+             xmlns:chart="clr-namespace:Syncfusion.Maui.SurfaceChart;assembly=Syncfusion.Maui.SurfaceChart"
+             xmlns:local="clr-namespace:GettingStartedSample">
+
+    <ContentPage.BindingContext>
+        <local:SurfaceViewModel/>
+    </ContentPage.BindingContext>
+
+    <chart:SfSurfaceChart x:Name="surfaceChart"
+                              Title="Surface Chart - Peaks Data"
+                              ItemsSource="{Binding DataValues}"
+                              XBindingPath="X" 
+                              YBindingPath="Y"
+                              ZBindingPath="Z">
+
+        <chart:SfSurfaceChart.ColorBarSettings>
+            <chart:SurfaceColorBarSettings TickCount="5"/>
+        </chart:SfSurfaceChart.ColorBarSettings>
+
+        <chart:SfSurfaceChart.XAxis>
+            <chart:SurfaceAxis>
+                <chart:SurfaceAxis.Title>
+                    <chart:SurfaceAxisTitle Text="X Axis"/>
+                </chart:SurfaceAxis.Title>
+            </chart:SurfaceAxis>
+        </chart:SfSurfaceChart.XAxis>
+        <chart:SfSurfaceChart.YAxis>
+            <chart:SurfaceAxis>
+                <chart:SurfaceAxis.Title>
+                    <chart:SurfaceAxisTitle Text="Y Axis"/>
+                </chart:SurfaceAxis.Title>
+            </chart:SurfaceAxis>
+        </chart:SfSurfaceChart.YAxis>
+        <chart:SfSurfaceChart.ZAxis>
+            <chart:SurfaceAxis>
+                <chart:SurfaceAxis.Title>
+                    <chart:SurfaceAxisTitle Text="Z Axis"/>
+                </chart:SurfaceAxis.Title>
+            </chart:SurfaceAxis>
+        </chart:SfSurfaceChart.ZAxis>
+
+    </chart:SfSurfaceChart>
+
+</ContentPage>
