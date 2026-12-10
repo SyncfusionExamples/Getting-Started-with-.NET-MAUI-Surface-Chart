@@ -312,3 +312,5 @@ public partial class MainPage : ContentPage
     }
 }
 ```
+
+![Surface chart in .NET MAUI](Images/GettingStartedImage.png)
